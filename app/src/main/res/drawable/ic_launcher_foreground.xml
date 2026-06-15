@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Crown for "King" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,60 L24,45 L38,52 L54,30 L70,52 L84,45 L78,60 Z" />
+
+    <!-- Wave for "Laundry" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,70 C34,65 44,75 54,70 C64,65 74,75 84,70 L84,80 C74,85 64,75 54,80 C44,85 34,75 24,80 Z" />
+
+    <!-- A simple circle around for structure -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M54,20 A34,34 0 1,1 53.9,20" />
+
+</vector>

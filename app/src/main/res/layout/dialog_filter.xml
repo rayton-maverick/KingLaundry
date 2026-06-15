@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status Proses"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <RadioButton android:id="@+id/rbStatusAll" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Semua" android:checked="true"/>
+        <RadioButton android:id="@+id/rbStatusDiterima" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Diterima"/>
+        <RadioButton android:id="@+id/rbStatusDicuci" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dicuci"/>
+        <RadioButton android:id="@+id/rbStatusSelesai" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Selesai"/>
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status Bayar"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgPayment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <RadioButton android:id="@+id/rbPayAll" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Semua" android:checked="true"/>
+        <RadioButton android:id="@+id/rbPayLunas" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Lunas"/>
+        <RadioButton android:id="@+id/rbPayBelum" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Belum Lunas"/>
+    </RadioGroup>
+
+</LinearLayout>
